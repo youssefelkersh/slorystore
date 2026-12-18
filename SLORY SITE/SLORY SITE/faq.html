@@ -1,0 +1,507 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>الأسئلة الشائعة | SLORY</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Tahoma, Arial, sans-serif;
+            background: #101010;
+            color: #fff;
+            line-height: 1.9;
+        }
+
+        header {
+            padding: 25px 8%;
+            border-bottom: 1px solid #333;
+            text-align: center;
+        }
+
+        .logo {
+            color: #c9a45c;
+            font-size: 32px;
+            letter-spacing: 6px;
+            font-weight: bold;
+            text-decoration: none;
+            direction: ltr;
+            display: inline-block;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px 55px;
+        }
+
+        .hero span {
+            color: #c9a45c;
+            letter-spacing: 3px;
+            font-size: 13px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            margin: 15px 0;
+            font-weight: 400;
+        }
+
+        .hero p {
+            color: #aaa;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .faq-container {
+            max-width: 900px;
+            margin: auto;
+            padding: 30px 25px 90px;
+        }
+
+        .faq-category {
+            color: #c9a45c;
+            font-size: 23px;
+            margin: 35px 0 20px;
+        }
+
+        .faq-item {
+            background: #191919;
+            border: 1px solid #333;
+            margin-bottom: 15px;
+            transition: 0.3s;
+        }
+
+        .faq-item:hover {
+            border-color: #c9a45c;
+        }
+
+        .faq-question {
+            width: 100%;
+            background: transparent;
+            border: none;
+            color: #fff;
+            padding: 22px 25px;
+            text-align: right;
+            font-family: inherit;
+            font-size: 16px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .faq-question .arrow {
+            color: #c9a45c;
+            font-size: 22px;
+            transition: 0.3s;
+            flex-shrink: 0;
+        }
+
+        .faq-item.active .arrow {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease;
+        }
+
+        .faq-answer p {
+            color: #aaa;
+            padding: 0 25px 22px;
+            font-size: 14px;
+        }
+
+        .contact-section {
+            background: #191919;
+            border: 1px solid #333;
+            text-align: center;
+            padding: 40px 25px;
+            margin-top: 60px;
+        }
+
+        .contact-section h2 {
+            color: #c9a45c;
+            margin-bottom: 15px;
+        }
+
+        .contact-section p {
+            color: #aaa;
+            margin-bottom: 20px;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background: #c9a45c;
+            color: #111;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .contact-btn:hover {
+            background: #fff;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid #333;
+            color: #777;
+        }
+
+        footer a {
+            color: #c9a45c;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .faq-question {
+                font-size: 14px;
+                padding: 18px;
+            }
+
+            .faq-category {
+                font-size: 20px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+        <a href="index.html" class="logo">SLORY</a>
+    </header>
+
+
+    <!-- Hero -->
+
+    <section class="hero">
+
+        <span>SLORY CUSTOMER CARE</span>
+
+        <h1>الأسئلة الشائعة</h1>
+
+        <p>
+            جمعنا لكم أهم الأسئلة والاستفسارات
+            لمساعدتكم في الحصول على أفضل تجربة تسوق مع SLORY.
+        </p>
+
+    </section>
+
+
+    <!-- FAQ Content -->
+
+    <main class="faq-container">
+
+
+        <!-- Category 1 -->
+
+        <h2 class="faq-category">الطلبات والشراء</h2>
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+                كيف يمكنني الطلب من متجر SLORY؟
+                <span class="arrow">⌄</span>
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    يمكنك تصفح المنتجات واختيار العطر الذي يناسبك،
+                    ثم إضافته إلى سلة التسوق وإكمال خطوات تسجيل الطلب
+                    وإدخال بيانات التوصيل.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+                هل أحتاج إلى إنشاء حساب لإتمام الطلب؟
+                <span class="arrow">⌄</span>
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    يمكنك إتمام طلبك وفقًا لخيارات الشراء المتاحة
+                    في المتجر، سواء من خلال حسابك أو كزائر.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+                هل يمكنني تعديل أو إلغاء الطلب؟
+                <span class="arrow">⌄</span>
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    يمكنك التواصل مع خدمة العملاء في أسرع وقت
+                    لطلب تعديل أو إلغاء الطلب، وذلك حسب حالة تجهيزه وشحنه.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- Category 2 -->
+
+        <h2 class="faq-category">الشحن والتوصيل</h2>
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+                هل توفرون خدمة التوصيل لجميع محافظات مصر؟
+                <span class="arrow">⌄</span>
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    نسعى لتوفير خدمة التوصيل لمختلف محافظات مصر،
+                    ويمكنك التأكد من إمكانية التوصيل إلى منطقتك
+                    أثناء تسجيل الطلب.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+                كم تستغرق مدة توصيل الطلب؟
+                <span class="arrow">⌄</span>
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    تختلف مدة التوصيل حسب المحافظة ومنطقة العميل،
+                    وسيتم توضيح التفاصيل المتاحة عند تأكيد الطلب.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+                كم تبلغ تكلفة الشحن؟
+                <span class="arrow">⌄</span>
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    تختلف مصاريف الشحن حسب عنوان التوصيل،
+                    وسيتم إبلاغك بالتكلفة قبل تأكيد الطلب.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- Category 3 -->
+
+        <h2 class="faq-category">المنتجات والعطور</h2>
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+                هل العطور المتوفرة أصلية؟
+                <span class="arrow">⌄</span>
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    نحرص في SLORY على توفير منتجات أصلية
+                    من مصادر موثوقة، مع الاهتمام بجودة المنتجات
+                    وتجربة العملاء.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+                هل لديكم عطور رجالي وحريمي؟
+                <span class="arrow">⌄</span>
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    نعم، نوفر تشكيلة متنوعة من العطور الرجالية
+                    والنسائية لتناسب مختلف الأذواق والمناسبات.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+                كيف أختار العطر المناسب لي؟
+                <span class="arrow">⌄</span>
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    يمكنك الاطلاع على وصف كل عطر ومكوناته
+                    وطبيعته العطرية، كما يمكنك التواصل معنا
+                    لمساعدتك في اختيار العطر المناسب لذوقك.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- Category 4 -->
+
+        <h2 class="faq-category">الاستبدال والاسترجاع</h2>
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+                هل يمكنني استبدال أو استرجاع العطر؟
+                <span class="arrow">⌄</span>
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    يمكنك الاطلاع على الشروط والتفاصيل الخاصة
+                    بالاستبدال والاسترجاع من خلال صفحة سياسة
+                    الاستبدال والاسترجاع.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+                ماذا أفعل إذا وصلني منتج تالف؟
+                <span class="arrow">⌄</span>
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    يرجى التواصل مع خدمة العملاء وإرسال رقم الطلب
+                    وصور توضح المشكلة، وسنعمل على مساعدتك
+                    في حلها وفقًا لسياسة المتجر وحقوق المستهلك.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- Contact -->
+
+        <section class="contact-section">
+
+            <h2>لم تجد إجابة لسؤالك؟</h2>
+
+            <p>
+                فريق خدمة عملاء SLORY يسعده مساعدتك
+                والإجابة عن جميع استفساراتك.
+            </p>
+
+            <a href="contact.html" class="contact-btn">
+                تواصل معنا
+            </a>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2026 SLORY - جميع الحقوق محفوظة</p>
+
+        <p>
+            <a href="index.html">العودة إلى الصفحة الرئيسية</a>
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script>
+
+        const questions = document.querySelectorAll(".faq-question");
+
+        questions.forEach(function(question) {
+
+            question.addEventListener("click", function() {
+
+                const currentItem = this.parentElement;
+                const answer = currentItem.querySelector(".faq-answer");
+
+                // Close other questions
+                document.querySelectorAll(".faq-item").forEach(function(item) {
+
+                    if (item !== currentItem) {
+
+                        item.classList.remove("active");
+
+                        item.querySelector(".faq-answer").style.maxHeight = null;
+
+                    }
+
+                });
+
+                // Toggle current question
+                currentItem.classList.toggle("active");
+
+                if (currentItem.classList.contains("active")) {
+
+                    answer.style.maxHeight = answer.scrollHeight + "px";
+
+                } else {
+
+                    answer.style.maxHeight = null;
+
+                }
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>

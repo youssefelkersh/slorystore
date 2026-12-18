@@ -1,0 +1,367 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>معلومات الشحن والتوصيل | SLORY</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Tahoma, Arial, sans-serif;
+            background: #101010;
+            color: #fff;
+            line-height: 1.9;
+        }
+
+        header {
+            padding: 25px 8%;
+            border-bottom: 1px solid #333;
+            text-align: center;
+        }
+
+        .logo {
+            color: #c9a45c;
+            font-size: 32px;
+            letter-spacing: 6px;
+            font-weight: bold;
+            text-decoration: none;
+            direction: ltr;
+            display: inline-block;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px 60px;
+        }
+
+        .hero span {
+            color: #c9a45c;
+            letter-spacing: 3px;
+            font-size: 13px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            margin: 15px 0;
+            font-weight: 400;
+        }
+
+        .hero p {
+            color: #aaa;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px 25px 90px;
+        }
+
+        .shipping-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-bottom: 60px;
+        }
+
+        .shipping-card {
+            background: #191919;
+            border: 1px solid #333;
+            padding: 35px 25px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .shipping-card:hover {
+            border-color: #c9a45c;
+            transform: translateY(-5px);
+        }
+
+        .shipping-card .icon {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .shipping-card h3 {
+            color: #c9a45c;
+            margin-bottom: 12px;
+        }
+
+        .shipping-card p {
+            color: #aaa;
+            font-size: 14px;
+        }
+
+        .shipping-info {
+            background: #191919;
+            border: 1px solid #333;
+            padding: 35px;
+            margin-bottom: 25px;
+            transition: 0.3s;
+        }
+
+        .shipping-info:hover {
+            border-color: #c9a45c;
+        }
+
+        .shipping-info h2 {
+            color: #c9a45c;
+            margin-bottom: 18px;
+            font-size: 23px;
+        }
+
+        .shipping-info p {
+            color: #bbb;
+            margin-bottom: 12px;
+        }
+
+        .shipping-info ul {
+            padding-right: 25px;
+            color: #bbb;
+        }
+
+        .shipping-info li {
+            margin-bottom: 10px;
+        }
+
+        .note {
+            border-right: 3px solid #c9a45c;
+            padding: 15px 20px;
+            background: #222;
+            color: #ccc;
+            margin-top: 20px;
+        }
+
+        .note a {
+            color: #c9a45c;
+            text-decoration: none;
+        }
+
+        .note a:hover {
+            color: #fff;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid #333;
+            color: #777;
+        }
+
+        footer a {
+            color: #c9a45c;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .shipping-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .shipping-info {
+                padding: 25px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+        <a href="index.html" class="logo">SLORY</a>
+    </header>
+
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <span>خدمة عملاء SLORY</span>
+
+        <h1>معلومات الشحن والتوصيل</h1>
+
+        <p>
+            عطوركم المفضلة تستحق رحلة مميزة.
+            نحرص في SLORY على وصول طلباتكم إليكم بأمان
+            وبأفضل تجربة توصيل ممكنة.
+        </p>
+
+    </section>
+
+
+    <!-- Main Content -->
+
+    <main class="container">
+
+
+        <!-- Shipping Features -->
+
+        <div class="shipping-grid">
+
+            <div class="shipping-card">
+
+                <div class="icon">🚚</div>
+
+                <h3>توصيل سريع</h3>
+
+                <p>
+                    نسعى لتوصيل طلباتكم في أسرع وقت ممكن
+                    حتى تستمتعوا بعطوركم المفضلة.
+                </p>
+
+            </div>
+
+
+            <div class="shipping-card">
+
+                <div class="icon">📦</div>
+
+                <h3>تغليف آمن</h3>
+
+                <p>
+                    نهتم بتغليف كل طلب بعناية
+                    للحفاظ على العطور وحمايتها أثناء الشحن.
+                </p>
+
+            </div>
+
+
+            <div class="shipping-card">
+
+                <div class="icon">📍</div>
+
+                <h3>التوصيل داخل مصر</h3>
+
+                <p>
+                    نسعى لتوفير خدمة التوصيل
+                    لمختلف محافظات جمهورية مصر العربية
+                    حسب نطاق التغطية المتاح.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Delivery Information -->
+
+        <section class="shipping-info">
+
+            <h2>01. معلومات التوصيل</h2>
+
+            <p>
+                في SLORY نحرص على تقديم تجربة توصيل
+                سهلة وآمنة لجميع عملائنا.
+            </p>
+
+            <ul>
+                <li>نوفر خدمة التوصيل لمختلف المحافظات حسب نطاق التغطية.</li>
+
+                <li>تختلف مدة التوصيل حسب عنوان العميل.</li>
+
+                <li>قد نتواصل معك لتأكيد بيانات الطلب قبل الشحن.</li>
+
+                <li>يرجى التأكد من صحة رقم الهاتف والعنوان المسجل عند الطلب.</li>
+            </ul>
+
+        </section>
+
+
+        <!-- Shipping Fees -->
+
+        <section class="shipping-info">
+
+            <h2>02. مصاريف الشحن</h2>
+
+            <p>
+                تختلف تكلفة الشحن حسب المحافظة
+                ومنطقة التوصيل وتفاصيل الطلب.
+            </p>
+
+            <p>
+                سيتم إبلاغك بمصاريف الشحن المستحقة
+                قبل تأكيد الطلب.
+            </p>
+
+        </section>
+
+
+        <!-- Order Tracking -->
+
+        <section class="shipping-info">
+
+            <h2>03. متابعة الطلب</h2>
+
+            <p>
+                بعد تأكيد طلبك وتجهيزه للشحن،
+                يمكن لفريق خدمة العملاء التواصل معك
+                لإبلاغك بآخر تحديثات حالة الطلب.
+            </p>
+
+            <div class="note">
+
+                هل تحتاج إلى مساعدة بخصوص طلبك؟
+
+                <a href="contact.html">
+                    تواصل مع فريق خدمة العملاء
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Important Information -->
+
+        <section class="shipping-info">
+
+            <h2>04. ملاحظات مهمة</h2>
+
+            <ul>
+                <li>تأكد من كتابة عنوان التوصيل بشكل صحيح.</li>
+
+                <li>يرجى التأكد من إمكانية التواصل معك عبر رقم الهاتف المسجل.</li>
+
+                <li>في حالة وجود أي مشكلة في استلام الطلب، يرجى التواصل معنا.</li>
+
+                <li>قد تختلف مواعيد التوصيل في العطلات الرسمية وفترات الضغط.</li>
+            </ul>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2026 SLORY - جميع الحقوق محفوظة</p>
+
+        <p>
+            <a href="index.html">العودة إلى الصفحة الرئيسية</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

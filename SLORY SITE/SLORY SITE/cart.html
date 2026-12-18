@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart | SLORY</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ========== HEADER ========== -->
+<header class="header">
+  <div class="header__container">
+
+    <a href="index.html" class="logo">
+      <img src="img/ICONf.png" alt="Logo">
+    </a>
+
+    <nav class="nav" id="nav">
+      <ul class="categories">
+        <li><a href="products.html">ALL CATEGORIES</a></li>
+        <li><a href="products.html?category=boxes">BOXES</a></li>
+        <li><a href="products.html?category=men">MEN</a></li>
+        <li><a href="products.html?category=women">WOMEN</a></li>
+        <li><a href="products.html?category=unisex">UNISEX</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__icons">
+      <a href="products.html?focus=search" aria-label="Search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </a>
+      <a href="#" aria-label="Account"><i class="fa-regular fa-user"></i></a>
+      <a href="cart.html" aria-label="Cart" class="cart">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart__count">0</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<!-- ========== CART ========== -->
+<section class="page-hero">
+  <h1>Your Cart</h1>
+</section>
+
+<section class="cart-page">
+  <div id="cartItems"></div>
+
+  <div class="cart-empty" id="cartEmpty" hidden>
+    <i class="fa-solid fa-bag-shopping"></i>
+    <p>Your cart is empty.</p>
+    <a href="products.html" class="btn btn--dark">Continue Shopping</a>
+  </div>
+
+  <div class="cart-summary" id="cartSummary" hidden>
+    <div class="cart-summary__row">
+      <span>Subtotal</span>
+      <span id="subtotal">0 EGP</span>
+    </div>
+    <div class="cart-summary__row cart-summary__row--total">
+      <span>Total</span>
+      <span id="total">0 EGP</span>
+    </div>
+    <a href="#" id="checkoutBtn" class="btn btn--primary cart-summary__checkout"><i class="fa-brands fa-whatsapp"></i> Checkout via WhatsApp</a>
+    <a href="products.html" class="cart-summary__continue">Continue Shopping</a>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="footer__container">
+
+    <div class="footer__col footer__brand">
+      <a href="index.html" class="footer__logo">SLORY</a>
+      <p>100% original perfumes at the best price, delivered fast to your door.</p>
+      <div class="footer__social">
+        <a href="https://www.instagram.com/slory.perfume" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/slory25" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://wa.me/201101812702" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="products.html">All Categories</a></li>
+        <li><a href="products.html?category=boxes">Boxes</a></li>
+        <li><a href="products.html?category=men">Men</a></li>
+        <li><a href="products.html?category=women">Women</a></li>
+        <li><a href="products.html?category=unisex">Unisex</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4>Help</h4>
+      <ul>
+        <li><a href="shipping.html">Shipping Info</a></li>
+        <li><a href="returns.html">Returns &amp; Exchanges</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <ul class="footer__contact">
+      
+        <li><i class="fa-solid fa-phone"></i> <a href="tel:+000000000000">+201101812702</a></li>
+        
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer__bottom">
+    <p>&copy; <span id="year">2026</span> SLORY. All rights reserved.</p>
+    <div class="footer__payments">
+      <i class="fa-brands fa-cc-visa"></i>
+      <i class="fa-brands fa-cc-mastercard"></i>
+      <i class="fa-solid fa-money-bill-wave"></i>
+    </div>
+  </div>
+</footer>
+
+<!-- ========== SCRIPTS ========== -->
+<script>
+  // منيو الموبايل
+  const toggle = document.getElementById('menuToggle');
+  const nav = document.getElementById('nav');
+  toggle.addEventListener('click', () => nav.classList.toggle('open'));
+
+  // السنة
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+<!-- كل ملف مرة واحدة بس، وproducts-data.js الأول -->
+<script src="js/products-data.js"></script>
+<script src="js/cart.js"></script>
+
+</body>
+</html>
