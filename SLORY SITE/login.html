@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | SLORY</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #090909;
+      color: #fff;
+      font-family: 'Montserrat', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 25px;
+    }
+
+    .login-container {
+      width: 100%;
+      max-width: 440px;
+      padding: 45px 38px;
+      border: 1px solid #353020;
+      background: #11110f;
+      box-shadow: 0 15px 60px rgba(0,0,0,.4);
+    }
+
+    .logo {
+      font-family: 'Bodoni Moda', serif;
+      color: #c8a85b;
+      font-size: 48px;
+      letter-spacing: 7px;
+      text-align: center;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #999;
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 38px;
+    }
+
+    h2 {
+      font-family: 'Bodoni Moda', serif;
+      font-size: 27px;
+      font-weight: 500;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .description {
+      text-align: center;
+      color: #999;
+      font-size: 12px;
+      margin-bottom: 30px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      font-size: 12px;
+      color: #c8a85b;
+      margin-bottom: 9px;
+    }
+
+    input {
+      width: 100%;
+      padding: 14px;
+      background: #191917;
+      border: 1px solid #38362e;
+      color: white;
+      outline: none;
+      font-size: 13px;
+    }
+
+    input:focus {
+      border-color: #c8a85b;
+    }
+
+    .forgot {
+      display: block;
+      text-align: right;
+      color: #c8a85b;
+      text-decoration: none;
+      font-size: 11px;
+      margin-top: 12px;
+    }
+
+    .login-btn {
+      width: 100%;
+      padding: 15px;
+      margin-top: 25px;
+      background: #c8a85b;
+      color: #111;
+      border: none;
+      font-weight: 600;
+      letter-spacing: 2px;
+      cursor: pointer;
+      transition: .3s;
+    }
+
+    .login-btn:hover {
+      background: #e0c47c;
+    }
+
+    .bottom-text {
+      text-align: center;
+      color: #999;
+      font-size: 12px;
+      margin-top: 28px;
+    }
+
+    .bottom-text a {
+      color: #c8a85b;
+      text-decoration: none;
+      margin-left: 5px;
+    }
+
+    .back-home {
+      display: block;
+      text-align: center;
+      margin-top: 25px;
+      color: #888;
+      text-decoration: none;
+      font-size: 11px;
+    }
+
+    .back-home:hover,
+    .forgot:hover,
+    .bottom-text a:hover {
+      color: white;
+    }
+
+    @media(max-width: 480px) {
+      .login-container {
+        padding: 35px 23px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="login-container">
+
+    <div class="logo">SLORY</div>
+    <div class="subtitle">Luxury Perfumes</div>
+
+    <h2>Welcome Back</h2>
+    <p class="description">Sign in to your SLORY account</p>
+
+    <form id="loginForm">
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input
+          type="email"
+          id="email"
+          placeholder="Enter your email"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          placeholder="Enter your password"
+          required
+        >
+        <a href="#" class="forgot" id="forgotPassword">
+          Forgot Password?
+        </a>
+      </div>
+
+      <button type="submit" class="login-btn">
+        SIGN IN
+      </button>
+
+    </form>
+
+    <p class="bottom-text">
+      Don't have an account?
+      <a href="register.html">Create Account</a>
+    </p>
+
+    <a href="index.html" class="back-home">
+      ← Back to Home
+    </a>
+
+  </main>
+
+  
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase.js"></script>
+<script src="js/auth.js"></script>
+
+
+</body>
+</html>

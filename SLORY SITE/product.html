@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product | SLORY</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ========== HEADER ========== -->
+<header class="header">
+  <div class="header__container">
+
+    <a href="index.html" class="logo">
+      <img src="img/ICONf.png" alt="Logo">
+    </a>
+
+    <nav class="nav" id="nav">
+      <ul class="categories">
+        <li><a href="products.html">ALL CATEGORIES</a></li>
+        <li><a href="products.html?category=boxes">BOXES</a></li>
+        <li><a href="products.html?category=men">MEN</a></li>
+        <li><a href="products.html?category=women">WOMEN</a></li>
+        <li><a href="products.html?category=unisex">UNISEX</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__icons">
+      <a href="products.html?focus=search" aria-label="Search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </a>
+      <a href="#" aria-label="Account"><i class="fa-regular fa-user"></i></a>
+      <a href="cart.html" aria-label="Cart" class="cart">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart__count">0</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<!-- ========== PRODUCT DETAILS (بتتعبّى من product.js) ========== -->
+<nav class="breadcrumb" id="breadcrumb"></nav>
+
+<section class="product-detail" id="productDetail"></section>
+
+<section class="related" id="relatedSection" hidden>
+  <div class="section-header">
+    <span class="section-header__sub">You May Also Like</span>
+    <h2 class="section-header__title">Related Products</h2>
+  </div>
+  <div class="products-grid" id="relatedGrid"></div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="footer__container">
+
+    <div class="footer__col footer__brand">
+      <a href="index.html" class="footer__logo">SLORY</a>
+      <p>100% original perfumes at the best price, delivered fast to your door.</p>
+      <div class="footer__social">
+      
+        <a href="https://www.instagram.com/slory.perfume" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/slory25" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://wa.me/201101812702" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="products.html">All Categories</a></li>
+        <li><a href="products.html?category=boxes">Boxes</a></li>
+        <li><a href="products.html?category=men">Men</a></li>
+        <li><a href="products.html?category=women">Women</a></li>
+        <li><a href="products.html?category=unisex">Unisex</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4>Help</h4>
+      <ul>
+        <li><a href="shipping.html">Shipping Info</a></li>
+        <li><a href="returns.html">Returns &amp; Exchanges</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <ul class="footer__contact">
+        <li><i class="fa-solid fa-phone"></i> <a href="tel:+000000000000">+201101812702</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer__bottom">
+    <p>&copy; <span id="year">2026</span> SLORY. All rights reserved.</p>
+    <div class="footer__payments">
+      <i class="fa-brands fa-cc-visa"></i>
+      <i class="fa-brands fa-cc-mastercard"></i>
+      <i class="fa-solid fa-money-bill-wave"></i>
+    </div>
+  </div>
+</footer>
+
+<!-- ========== SCRIPTS ========== -->
+<script>
+  // منيو الموبايل
+  const toggle = document.getElementById('menuToggle');
+  const nav = document.getElementById('nav');
+  toggle.addEventListener('click', () => nav.classList.toggle('open'));
+
+  // السنة
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+<!-- كل ملف مرة واحدة بس، وproducts-data.js الأول -->
+<script src="js/products-data.js"></script>
+<script src="js/product.js"></script>
+<script src="js/cart.js"></script>
+
+</body>
+
+
+<a href="https://wa.me/201101812702"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="تواصل معنا عبر واتساب">
+
+    <svg viewBox="0 0 32 32" width="34" height="34"
+         fill="white">
+        <path d="M16.04 2.67A13.25 13.25 0 0 0 4.6 22.59L2.67 29.33l6.9-1.81a13.3 13.3 0 1 0 6.47-24.85Zm0 24.3a11 11 0 0 1-5.6-1.53l-.4-.24-4.1 1.08 1.1-4-.26-.41a10.94 10.94 0 1 1 9.26 5.1Zm6.02-8.2c-.33-.17-1.95-.96-2.25-1.07-.3-.11-.52-.17-.74.17-.22.33-.85 1.07-1.04 1.29-.19.22-.38.25-.71.08-.33-.17-1.4-.52-2.67-1.65-.99-.88-1.66-1.97-1.85-2.3-.19-.33-.02-.51.14-.67.15-.15.33-.39.5-.58.17-.19.22-.33.33-.55.11-.22.06-.41-.03-.58-.08-.17-.74-1.78-1.02-2.44-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.58.08-.88.41-.3.33-1.15 1.13-1.15 2.74s1.18 3.18 1.34 3.4c.17.22 2.32 3.54 5.62 4.96.79.34 1.41.54 1.89.69.79.25 1.5.22 2.06.13.63-.09 1.95-.8 2.23-1.57.27-.77.27-1.43.19-1.57-.08-.14-.3-.22-.63-.39Z"/>
+    </svg>
+
+</a>
+
+<style>
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+    width: 58px;
+    height: 58px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    z-index: 9999;
+    transition: 0.3s;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    background: #1ebe5d;
+}
+</style>
+
+</html>
